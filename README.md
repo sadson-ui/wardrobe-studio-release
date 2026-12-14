@@ -14,7 +14,7 @@ The main window has three views:
 - **Inspect** shows the most recently inspected look and its appearance data
 - **Settings** opens the addon options. Press it again to return to the template manager
 
-> Screenshot placeholder: Main window / template manager
+<img src="https://github.com/sadson-ui/wardrobe-studio-release/blob/main/pngs/WardrobeStudio_Templates.png">
 
 ## Capture and save a look
 
@@ -29,7 +29,7 @@ The capture includes armor, available dyes, backpack, aquabreather, outfit, and 
 
 The armor class, race, and gender selectors are shown below the preview in **Inspect**. Choose these before saving to store the values with the template. Leaving armor class set to **Unknown** keeps automatic armor-class detection enabled; race and gender remain **Unknown** until selected.
 
-> Screenshot placeholder: Inspect view with Save template and Copy GW2 code
+<img src="https://github.com/sadson-ui/wardrobe-studio-release/blob/main/pngs/WardrobeStudio_Inspect_view.png">
 
 ## Copy and share a wardrobe code
 
@@ -49,13 +49,11 @@ Select **Open inspection** on a card to view its saved appearance. That window s
 
 Select **Delete** and confirm to remove a template and its associated preview image.
 
-> Screenshot placeholder: Saved template cards and filters
->
-> Screenshot placeholder: Cosmetic Inspection detail window
-
 ## Find an item or dye on the Wiki
 
 In the Cosmetic Inspection detail window, right-click a skin icon or a dye swatch and choose **Search the Guild Wars 2 Wiki**. Dye searches include “Dye” in the query, for example **Walnut Dye**.
+
+<img src="https://github.com/sadson-ui/wardrobe-studio-release/blob/main/pngs/WardrobeStudio_Cosmetic_Inspection.png">
 
 Skin and dye names are looked up using the public Guild Wars 2 API. The name may take a moment to appear after opening a saved inspection. If a name is unavailable, the Wiki search is disabled instead of searching for an unreliable numeric ID. Choose **Retry name lookup** in the right-click menu, then open the menu again once the name has loaded.
 
@@ -72,7 +70,7 @@ Open **Settings** in the main window to configure:
 - **Use custom template naming**: build the suggested name from the inspected character name, date, and/or time. Character-name reading is experimental and can fall back to “Inspect” if it cannot read the name
 
 
-> Screenshot placeholder: Settings
+<img src="https://github.com/sadson-ui/wardrobe-studio-release/blob/main/pngs/WardrobeStudio_Settings.png">
 
 ## Tips and limitations
 
