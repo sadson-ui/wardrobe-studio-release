@@ -45,7 +45,8 @@ The template manager shows saved templates as cards. Each card can include a pre
 - Filter by armor class, race, and gender. Filters combine, so a template must match every selected filter
 - Refresh the list after files have been added or changed outside the addon
 
-Select **Open inspection** on a card to view its saved appearance. That window shows the character preview, armor, backpack, outfit, and available weapons. Its position is saved and restored the next time it opens. Hover a saved thumbnail for about one second to see a larger popup preview.
+Select **Open inspection** on a card to view its saved appearance. That window shows the character preview, armor, backpack, outfit, and available weapons. Its position is saved and restored the next time it opens. Hover a saved thumbnail for about one second to see a larger popup preview. 
+Some skins use different dye slots based on race and/or gender.
 
 Select **Delete** and confirm to remove a template and its associated preview image.
 
